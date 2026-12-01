@@ -8,10 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yereong/Codin">GitHub</a> ·
-  <a href="https://codin.inu.ac.kr/login">Web</a> ·
-  <a href="https://play.google.com/store/apps/details?id=com.codin_android_app&hl=ko">Google Play</a> ·
-  <a href="https://apps.apple.com/kr/app/codin/id6742378374">App Store</a>
+  <a href="https://github.com/yereong/Codin">GitHub</a>
 </p>
 
 > ⚠️ 서비스는 학교 이메일로만 로그인 가능합니다.
